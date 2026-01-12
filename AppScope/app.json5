@@ -1,6 +1,6 @@
 {
   "app": {
-    "bundleName": "com.hmosdemos.qiblafinder",
+    "bundleName": "com.hmosdemos.wearable.qibla_finder",
     "vendor": "hmosdemos",
     "versionCode": 1000000,
     "versionName": "1.0.0",

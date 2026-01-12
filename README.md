@@ -1,5 +1,5 @@
-> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
 
+> **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS-Wearable Index](https://github.com/Explore-In-HMOS-Wearable/hmos-index).
 
 # Qibla Finder
 
@@ -8,8 +8,8 @@
 # Preview
 
 <p align="left">
-    <img src="ScreenShots/ss1.png" width="25%" />
-    <img src="ScreenShots/ss2.png" width="25%" />
+    <img src="screenShots/ss1.png" width="25%" />
+    <img src="screenShots/ss2.png" width="25%" />
 </p>
 
 # Use Cases

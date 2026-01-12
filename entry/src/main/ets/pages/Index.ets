@@ -52,13 +52,14 @@ struct Index {
           const z = data.z
           const w = data.w
 
-          const siny_cosp = 2 * (w * z + x * y)
-          const cosy_cosp = 1 - 2 * (y * y + z * z)
-          const azimuthRad = Math.atan2(siny_cosp, cosy_cosp)
+          const sinyCosp = 2 * (w * z + x * y)
+          const cosyCosp = 1 - 2 * (y * y + z * z)
+          const azimuthRad = Math.atan2(sinyCosp, cosyCosp)
           const azimuthDeg = (azimuthRad * 180 / Math.PI + 360) % 360
 
           this.azimuth = azimuthDeg
-          //this.azimuth = (this.azimuth + 1) % 360 // for testing, emulator does not support ROTATION_VECTOR data currently
+          //this.azimuth = (this.azimuth + 1) % 360
+          // for testing, emulator does not support ROTATION_VECTOR data currently
         },
         { interval: 100 }
       );

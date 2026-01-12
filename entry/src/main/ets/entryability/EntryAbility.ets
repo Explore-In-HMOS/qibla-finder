@@ -11,7 +11,8 @@ const permissions: Array<Permissions> = ['ohos.permission.LOCATION', 'ohos.permi
 function reqPermissionsFromUser(permissions: Array<Permissions>, context: common.UIAbilityContext): void {
 
   let atManager: abilityAccessCtrl.AtManager = abilityAccessCtrl.createAtManager();
-  // The return value of requestPermissionsFromUser determines whether to display a dialog box to request user authorization.
+  // The return value of requestPermissionsFromUser determines
+  // whether to display a dialog box to request user authorization.
   atManager.requestPermissionsFromUser(context, permissions).then((data) => {
     let grantStatus: Array<number> = data.authResults;
     let length: number = grantStatus.length;
