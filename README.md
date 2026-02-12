@@ -8,8 +8,8 @@
 # Preview
 
 <p align="left">
-    <img src="screenShots/ss1.png" width="25%" />
-    <img src="screenShots/ss2.png" width="25%" />
+    <img src="ScreenShots/ss1.png" width="25%" />
+    <img src="ScreenShots/ss2.png" width="25%" />
 </p>
 
 # Use Cases
