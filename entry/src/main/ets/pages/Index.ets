@@ -15,7 +15,7 @@ const qiblaCoords: Location = { lat: 21.4224779, long: 39.8251832 }
 struct Index {
   @State azimuth: number = 0
   @State qiblaBearing: number = 0
-  private timer1: number = 0
+  private timer1: number = -1
   @State location: Location = { lat: 0, long: 0 }
 
   async getCurrentLocation() {
@@ -36,7 +36,10 @@ struct Index {
     }
   }
 
-  onPageShow() {
+  onPageShow(): void {
+    if (this.timer1 !== -1) {
+      return
+    }
     this.getCurrentLocation()
     this.timer1 = setInterval(() => {
       this.getCurrentLocation()
@@ -67,6 +70,27 @@ struct Index {
       console.error('Rotation sensor start error:', err);
     }
 
+  }
+
+  onPageHide(): void {
+    this.stopUpdates()
+  }
+
+  aboutToDisappear(): void {
+    this.stopUpdates()
+  }
+
+  private stopUpdates(): void {
+    if (this.timer1 === -1) {
+      return
+    }
+    clearInterval(this.timer1)
+    this.timer1 = -1
+    try {
+      sensor.off(sensor.SensorId.ROTATION_VECTOR);
+    } catch (err) {
+      console.error('Rotation sensor stop error:', err);
+    }
   }
 
   private greatCircleBearing(l1: Location, l2: Location): number {
